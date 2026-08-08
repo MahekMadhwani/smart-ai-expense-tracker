@@ -109,6 +109,5 @@ Google Colab (upload the `.ipynb` and the relevant `.csv`/`.pkl` files).
 
 ##App Link
 
-
-smart-ai-expense-tracker.streamlit.app
+https://smart-ai-expense-tracking.streamlit.app/
 
