@@ -108,5 +108,7 @@ Google Colab (upload the `.ipynb` and the relevant `.csv`/`.pkl` files).
 - Real bank/card integration via a service like Plaid
 
 ##App Link
+
+
 smart-ai-expense-tracker.streamlit.app
 
