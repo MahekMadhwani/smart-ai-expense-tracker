@@ -107,6 +107,4 @@ Google Colab (upload the `.ipynb` and the relevant `.csv`/`.pkl` files).
 - Add budget-setting and alerting features
 - Real bank/card integration via a service like Plaid
 
-## License
 
-This is a personal learning project. Feel free to fork and adapt it.
